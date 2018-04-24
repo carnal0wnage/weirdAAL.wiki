@@ -77,7 +77,7 @@ DescribeAccountLimits IS allowed
 ```
 
 
-# List services for key
+# List services by key
 
 ```
 $ python3 weirdAAL.py -m list_services_by_key -t MyTarget
