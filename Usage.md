@@ -1,8 +1,8 @@
-# Set a AWS key pair
+# Set an AWS key pair
 
-* WeirdAAL uses boto3 and it handles standard AWS keypair setups.  This means that WeirdAAL will also support STS tokens via the boto3 library.
+WeirdAAL uses boto3 and it handles standard AWS keypair setups.  This means that WeirdAAL will also support STS tokens via the boto3 library.
 
-* copy env.sample to .env and put in a AWS keypair
+copy env.sample to .env and put in a AWS keypair
 
 ```
 $cat env.sample
@@ -18,8 +18,141 @@ $cp env.sample .env
 os.environ['AWS_SHARED_CREDENTIALS_FILE'] = '.env'
 ```
 
+# Run the recon module
+WeirdAAL assumes you've ran the recon module `-m recon_all` with your key pair of interest to get things going. So it's best to go ahead and do that.
+
+```
+python3 weirdAAL.py -m recon_all -t MyTarget
+```
+
+If you dont have a valid key, WeirdAAL will let you know and exit.
+
+```
+$ python3 weirdAAL.py -m recon_all -t MyTarget
+The AWS Access Keys are not valid/active
+Please supply keys as outlined in our README.md file
+AKIAJJDUCEIM2O7KG34B : The AWS KEY IS INVALID. Exiting
+```
+
+Assuming the key works the recon module will attempt to enumerate each service available to the boto3 v1.7.4 library
+
+```
+G$ python3 weirdAAL.py -m recon_all -t MyTarget
+Account Id: 19XXXXXXXXXX
+Root Key!!! [or IAM access]
+Printing Account Summary
+{    'AccessKeysPerUserQuota': 2,
+     'AccountAccessKeysPresent': 1,
+     'AccountMFAEnabled': 1,
+     'AccountSigningCertificatesPresent': 0,
+     'AssumeRolePolicySizeQuota': 2048,
+     ........
+```
+```
+python3 weirdAAL.py -m recon_all -t MyTarget
+Account Id: 382756349351
+AKIAIXXXXXXXXXXXXXXX : Is NOT a root key
+### Enumerating ACM Permissions ###
+An error occurred (AccessDeniedException) when calling the ListCertificates operation: User: arn:aws:iam::XXXXXXXXXXXX:user/training is not authorized to perform: acm:ListCertificates
+
+[-] No acm actions allowed [-]
 
 
+### Enumerating AWS Certificate Manager Private Certificate Authority (ACM-PCA) Permissions ###
+An error occurred (AccessDeniedException) when calling the ListCertificateAuthorities operation: User: arn:aws:iam::XXXXXXXXXXX:user/training is not authorized to perform: acm-pca:ListCertificateAuthorities
+
+[-] No acm-pca actions allowed [-]
+...
+[+] ec2 Actions allowed are [+]
+['DescribeInstances', 'DescribeInstanceStatus', 'DescribeImages', 'DescribeVolumes', 'DescribeSnapshots', 'DescribeAccountAttributes', 'DescribeAddresses', 'DescribeAvailabilityZones', 'DescribeBundleTasks', 'DescribeClassicLinkInstances', 'DescribeConversionTasks', 'DescribeCustomerGateways', 'DescribeDhcpOptions', 'DescribeEgressOnlyInternetGateways', 'DescribeExportTasks', 'DescribeFlowLogs', 'DescribeHostReservations', 'DescribeIamInstanceProfileAssociations', 'DescribeImportImageTasks', 'DescribeImportSnapshotTasks', 'DescribeInternetGateways', 'DescribeKeyPairs', 'DescribeLaunchTemplates', 'DescribeMovingAddresses', 'DescribeNatGateways', 'DescribeNetworkAcls', 'DescribeNetworkInterfaces', 'DescribePlacementGroups', 'DescribePrefixLists', 'DescribeReservedInstances', 'DescribeReservedInstancesModifications', 'DescribeRouteTables', 'DescribeScheduledInstances', 'DescribeSecurityGroups', 'DescribeSpotDatafeedSubscription', 'DescribeSubnets', 'DescribeTags', 'DescribeVolumeStatus', 'DescribeVpcClassicLink', 'DescribeVpcClassicLinkDnsSupport', 'DescribeVpcEndpointServices', 'DescribeVpcEndpoints', 'DescribeVpcPeeringConnections', 'DescribeVpcs', 'DescribeVpnConnections', 'DescribeVpnGateways']
+...
+### Enumerating ElasticLoadBalancing Permissions ###
+DescribeLoadBalancers IS allowed
+DescribeAccountLimits IS allowed
+
+[+] elb Actions allowed are [+]
+['DescribeLoadBalancers', 'DescribeAccountLimits']
+...
+
+```
+
+
+# List services for key
+
+```
+$ python3 weirdAAL.py -m list_services_by_key -t MyTarget
+Services enumerated for AKIAXXXXXXXXXXXXXX
+autoscaling:DescribeAccountLimits
+autoscaling:DescribeAdjustmentTypes
+autoscaling:DescribeAutoScalingInstances
+autoscaling:DescribeAutoScalingGroups
+autoscaling:DescribeLaunchConfigurations
+autoscaling:DescribeScheduledActions
+autoscaling:DescribeTags
+autoscaling:DescribeTerminationPolicyTypes
+autoscaling:DescribePolicies
+cloudwatch:ListMetrics
+cloudwatch:DescribeAlarmHistory
+cloudwatch:DescribeAlarms
+ec2:DescribeInstances
+ec2:DescribeInstanceStatus
+ec2:DescribeImages
+ec2:DescribeVolumes
+ec2:DescribeSnapshots
+ec2:DescribeAccountAttributes
+ec2:DescribeAddresses
+ec2:DescribeAvailabilityZones
+ec2:DescribeBundleTasks
+ec2:DescribeClassicLinkInstances
+ec2:DescribeConversionTasks
+ec2:DescribeCustomerGateways
+ec2:DescribeDhcpOptions
+ec2:DescribeEgressOnlyInternetGateways
+ec2:DescribeExportTasks
+ec2:DescribeFlowLogs
+ec2:DescribeHostReservations
+ec2:DescribeIamInstanceProfileAssociations
+ec2:DescribeImportImageTasks
+ec2:DescribeImportSnapshotTasks
+ec2:DescribeInternetGateways
+ec2:DescribeKeyPairs
+ec2:DescribeLaunchTemplates
+ec2:DescribeMovingAddresses
+ec2:DescribeNatGateways
+ec2:DescribeNetworkAcls
+ec2:DescribeNetworkInterfaces
+ec2:DescribePlacementGroups
+ec2:DescribePrefixLists
+ec2:DescribeReservedInstances
+ec2:DescribeReservedInstancesModifications
+ec2:DescribeRouteTables
+ec2:DescribeScheduledInstances
+ec2:DescribeSecurityGroups
+ec2:DescribeSpotDatafeedSubscription
+ec2:DescribeSubnets
+ec2:DescribeTags
+ec2:DescribeVolumeStatus
+ec2:DescribeVpcClassicLink
+ec2:DescribeVpcClassicLinkDnsSupport
+ec2:DescribeVpcEndpointServices
+ec2:DescribeVpcEndpoints
+ec2:DescribeVpcPeeringConnections
+ec2:DescribeVpcs
+ec2:DescribeVpnConnections
+ec2:DescribeVpnGateways
+elasticbeanstalk:DescribeApplications
+elasticbeanstalk:DescribeApplicationVersions
+elasticbeanstalk:DescribeEnvironments
+elasticbeanstalk:DescribeEvents
+elb:DescribeLoadBalancers
+elb:DescribeAccountLimits
+elbv2:DescribeLoadBalancers
+elbv2:DescribeAccountLimits
+elbv2:DescribeTargetGroups
+opsworks:DescribeStacks
+route53:ListGeoLocations
+sts:GetCallerIdentity
+```
 
 # TLDR
 1. cp env.sample to .env and put in a key pair
