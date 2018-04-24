@@ -11,6 +11,8 @@ aws_access_key_id = <insert key id>
 aws_secret_access_key = <insert secret key>
 
 $cp env.sample .env
+
+$vi .env
 ```
 * WeirdAAL overwrites the local AWS_SHARED_CREDENTIALS_FILE environment variable with .env
 * .env contains the key we want to test/use
