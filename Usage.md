@@ -64,7 +64,7 @@ An error occurred (AccessDeniedException) when calling the ListCertificateAuthor
 [-] No acm-pca actions allowed [-]
 ...
 [+] ec2 Actions allowed are [+]
-['DescribeInstances', 'DescribeInstanceStatus', 'DescribeImages', 'DescribeVolumes', 'DescribeSnapshots', 'DescribeAccountAttributes', 'DescribeAddresses', 'DescribeAvailabilityZones', 'DescribeBundleTasks', 'DescribeClassicLinkInstances', 'DescribeConversionTasks', 'DescribeCustomerGateways', 'DescribeDhcpOptions', 'DescribeEgressOnlyInternetGateways', 'DescribeExportTasks', 'DescribeFlowLogs', 'DescribeHostReservations', 'DescribeIamInstanceProfileAssociations', 'DescribeImportImageTasks', 'DescribeImportSnapshotTasks', 'DescribeInternetGateways', 'DescribeKeyPairs', 'DescribeLaunchTemplates', 'DescribeMovingAddresses', 'DescribeNatGateways', 'DescribeNetworkAcls', 'DescribeNetworkInterfaces', 'DescribePlacementGroups', 'DescribePrefixLists', 'DescribeReservedInstances', 'DescribeReservedInstancesModifications', 'DescribeRouteTables', 'DescribeScheduledInstances', 'DescribeSecurityGroups', 'DescribeSpotDatafeedSubscription', 'DescribeSubnets', 'DescribeTags', 'DescribeVolumeStatus', 'DescribeVpcClassicLink', 'DescribeVpcClassicLinkDnsSupport', 'DescribeVpcEndpointServices', 'DescribeVpcEndpoints', 'DescribeVpcPeeringConnections', 'DescribeVpcs', 'DescribeVpnConnections', 'DescribeVpnGateways']
+['DescribeInstances', 'DescribeInstanceStatus', 'DescribeImages', 'DescribeVolumes', 'DescribeSnapshots', 'DescribeAccountAttributes', 'DescribeAddresses', SNIP']
 ...
 ### Enumerating ElasticLoadBalancing Permissions ###
 DescribeLoadBalancers IS allowed
