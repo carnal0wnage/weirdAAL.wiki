@@ -16,9 +16,7 @@ $vi .env
 ```
 * WeirdAAL overwrites the local AWS_SHARED_CREDENTIALS_FILE environment variable with .env
 * .env contains the key we want to test/use
-```
-os.environ['AWS_SHARED_CREDENTIALS_FILE'] = '.env'
-```
+
 
 # Run the recon module
 WeirdAAL assumes you've ran the recon module `-m recon_all` with your key pair of interest to get things going. So it's best to go ahead and do that.
@@ -154,6 +152,45 @@ elbv2:DescribeTargetGroups
 opsworks:DescribeStacks
 route53:ListGeoLocations
 sts:GetCallerIdentity
+```
+
+#Use available services to pivot for more data
+```
+$ python3 weirdAAL.py -m ec2_describe_instances_basic -t MyTarget
+[+] Listing instances for region: us-east-1 [+]
+InstanceID: i-<REMOVED>, InstanceType: t2.micro, State: {'Code': 16, 'Name': 'running'}, Launchtime: 2015-03-02 17:54:36+00:00
+InstanceID: i-<REMOVED>, InstanceType: t2.micro, State: {'Code': 80, 'Name': 'stopped'}, Launchtime: 2017-07-21 10:08:41+00:00
+InstanceID: i-<REMOVED>, InstanceType: t2.micro, State: {'Code': 80, 'Name': 'stopped'}, Launchtime: 2016-12-28 10:58:43+00:00
+[-] List instances allowed for us-east-2 but no results [-]
+[-] List instances allowed for us-west-1 but no results [-]
+[-] List instances allowed for us-west-2 but no results [-]
+[-] List instances allowed for ca-central-1 but no results [-]
+[-] List instances allowed for eu-central-1 but no results [-]
+[+] Listing instances for region: eu-west-1 [+]
+InstanceID: i-<REMOVED>, InstanceType: t2.large, State: {'Code': 80, 'Name': 'stopped'}, Launchtime: 2018-04-12 09:59:56+00:00
+InstanceID: i-<REMOVED>, InstanceType: t2.large, State: {'Code': 80, 'Name': 'stopped'}, Launchtime: 2018-04-18 08:18:09+00:00
+[-] List instances allowed for eu-west-2 but no results [-]
+[-] List instances allowed for ap-northeast-1 but no results [-]
+[-] List instances allowed for ap-northeast-2 but no results [-]
+[-] List instances allowed for ap-southeast-1 but no results [-]
+[-] List instances allowed for ap-southeast-2 but no results [-]
+
+$ python3 weirdAAL.py -m cloudwatch_list_metrics -t MyTarget
+### Printing Cloudwatch List Metrics ###
+### Listing Metrics for us-east-1 ###
+{    'Dimensions': [    {'Name': 'ServiceName', 'Value': 'AmazonEC2'},
+                        {'Name': 'Currency', 'Value': 'USD'}],
+     'MetricName': 'EstimatedCharges',
+     'Namespace': 'AWS/Billing'}
+{    'Dimensions': [    {'Name': 'ServiceName', 'Value': 'awskms'},
+                        {'Name': 'Currency', 'Value': 'USD'}],
+     'MetricName': 'EstimatedCharges',
+     'Namespace': 'AWS/Billing'}
+{    'Dimensions': [    {'Name': 'ServiceName', 'Value': 'AmazonGlacier'},
+                        {'Name': 'Currency', 'Value': 'USD'}],
+     'MetricName': 'EstimatedCharges',
+     'Namespace': 'AWS/Billing'}
+...
 ```
 
 # TLDR
