@@ -8,6 +8,16 @@ WeirdAAL uses python3. It will probably work with python 2.x but it's unsupporte
 
 
 
+# Set up the database
+
+WeirdAAL uses a sqlite3 to store some data. This isn't optional. If you don't do this...things will break
+
+```
+$ python3 create_dbs.py 
+created table: AWSKey
+created table: recon
+created table: services
+```
 
 # Ignoring local file changes
 Important / sensitive files should be included in .gitignore but in the event one isnt you can do the below to tell git to ignore changes in it
