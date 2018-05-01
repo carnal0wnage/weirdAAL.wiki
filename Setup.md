@@ -10,13 +10,20 @@ WeirdAAL uses python3. It will probably work with python 2.x but it's unsupporte
 
 # Set up the database
 
-WeirdAAL uses a sqlite3 to store some data. This isn't optional. If you don't do this...things will break
+WeirdAAL uses a sqlite3 to store some data. This isn't optional. If you don't do this...Things. Will. Break.
 
 ```
 $ python3 create_dbs.py 
 created table: AWSKey
 created table: recon
 created table: services
+```
+# Proxy support
+boto3 will pick up proxy variables from the environmental variables (tested on linux & OSX) 
+
+check weirdAAL.py file to see where you can just put the ip:port of a proxy that supports SSL, this will override anything currently set while weirdAAL runs.
+```
+# os.environ['HTTPS_PROXY'] = 'https://127.0.0.1:8888'
 ```
 
 # Ignoring local file changes
