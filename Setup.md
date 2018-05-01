@@ -18,13 +18,6 @@ created table: AWSKey
 created table: recon
 created table: services
 ```
-# Proxy support
-boto3 will pick up proxy variables from the environmental variables (tested on linux & OSX) 
-
-check weirdAAL.py file to see where you can just put the ip:port of a proxy that supports SSL, this will override anything currently set while weirdAAL runs.
-```
-# os.environ['HTTPS_PROXY'] = 'https://127.0.0.1:8888'
-```
 
 # Ignoring local file changes
 Important / sensitive files should be included in .gitignore but in the event one isnt you can do the below to tell git to ignore changes in it
