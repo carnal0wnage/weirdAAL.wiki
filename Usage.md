@@ -17,6 +17,13 @@ $vi .env
 * WeirdAAL overwrites the local AWS_SHARED_CREDENTIALS_FILE environment variable with .env
 * .env contains the key we want to test/use
 
+# Proxy support
+boto3 will pick up proxy variables from the environmental variables (tested on linux & OSX) 
+
+check weirdAAL.py file to see where you can just put the ip:port of a proxy that supports SSL, this will override anything currently set while weirdAAL runs.
+```
+# os.environ['HTTPS_PROXY'] = 'https://127.0.0.1:8888'
+```
 
 # Run the recon module
 WeirdAAL assumes you've ran the recon module `-m recon_all` with your key pair of interest to get things going. So it's best to go ahead and do that.
