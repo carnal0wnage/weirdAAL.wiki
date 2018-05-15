@@ -13,3 +13,5 @@ Modules
 * [ECR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ecr)
 * [ElasticBeanStalk](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_elasticbeanstalk)
 * [EMR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_emr)
+* [Firehose](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_firehose)
+* 
