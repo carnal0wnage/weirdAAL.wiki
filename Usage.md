@@ -1,3 +1,5 @@
+The following assumes you successfully made it through the [Setup](https://github.com/carnal0wnage/weirdAAL/wiki/Setup) process
+
 # Set an AWS key pair
 
 WeirdAAL uses boto3 and it handles standard AWS keypair setups.  This means that WeirdAAL will also support STS tokens via the boto3 library.
