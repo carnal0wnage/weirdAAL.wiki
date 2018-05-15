@@ -9,5 +9,5 @@ Modules
 * [Database (local)](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_database_operations)
 * [DynamoDB](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_dynamodb)
 * [DynamoDBStreams](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_dynamodbstreams)
-* EC2
+* [EC2](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ec2)
 * EMR
