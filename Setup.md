@@ -4,7 +4,19 @@ WeirdAAL uses python3. It will probably work with python 2.x but it's unsupporte
 
 ## setup infoz
 
-`some setup instructions go here...`
+```
+git clone https://github.com/carnal0wnage/weirdAAL.git
+cd weirdAAL
+
+apt-get install python3-venv (if required)
+
+python3 -m venv weirdAAL
+
+source weirdAAL/bin/activate
+
+pip3 install -r requirements.txt
+
+```
 
 
 
