@@ -6,5 +6,6 @@ Modules
 * [CloudWatch](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_cloudwatch)
 * [Config](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_config)
 * [DataPipeLine](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_datapipeline)
+* [Database (local)](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_database_operations)
 * EC2
 * EMR
