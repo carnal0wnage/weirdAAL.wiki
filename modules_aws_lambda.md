@@ -1,3 +1,5 @@
+# Functions
+
 **module\_lambda\_get\_account\_settings**()
 
 Returns a customer's account settings.  
