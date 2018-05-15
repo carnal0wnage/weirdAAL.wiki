@@ -5,5 +5,6 @@ Modules
 * [CloudTrail](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_cloudtrail)
 * [CloudWatch](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_cloudwatch)
 * [Config](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_config)
+* [DataPipeLine](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_datapipeline)
 * EC2
 * EMR
