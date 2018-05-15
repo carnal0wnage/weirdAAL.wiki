@@ -12,4 +12,4 @@ Modules
 * [EC2](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ec2)
 * [ECR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ecr)
 * [ElasticBeanStalk](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_elasticbeanstalk)
-* EMR
+* [EMR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_emr)
