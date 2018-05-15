@@ -11,4 +11,5 @@ Modules
 * [DynamoDBStreams](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_dynamodbstreams)
 * [EC2](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ec2)
 * [ECR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ecr)
+* [ElasticBeanStalk](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_elasticbeanstalk)
 * EMR
