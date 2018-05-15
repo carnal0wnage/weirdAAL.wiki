@@ -20,3 +20,4 @@ Modules
 * [Pricing](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_pricing)
 * [RDS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_rds)
 * [Recon](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_recon)
+* [Route53](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_route53)
