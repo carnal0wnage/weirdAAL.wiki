@@ -1,4 +1,4 @@
-#Functions
+# Functions
 
 **module\_translate\_translate_text**(*text)
 
