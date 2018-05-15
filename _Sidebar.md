@@ -19,4 +19,4 @@ Modules
 * [Opsworks](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_opsworks)
 * [Pricing](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_pricing)
 * [RDS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_rds)
-* 
+* [Recon](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_recon)
