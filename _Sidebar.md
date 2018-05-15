@@ -23,5 +23,5 @@ Modules
 * [Route53](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_route53)
 * SES
 * SQS
-* STS
+* [STS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_sts)
 * [Translate](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_translate)
