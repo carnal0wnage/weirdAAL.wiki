@@ -24,4 +24,4 @@ Modules
 * SES
 * SQS
 * STS
-* Translate
+* [Translate](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_translate)
