@@ -15,4 +15,5 @@ Modules
 * [EMR](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_emr)
 * [Firehose](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_firehose)
 * [IAM Pwn](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iampwn)
-* IAM
+* [IAM](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iam)
+*
