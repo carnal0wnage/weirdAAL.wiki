@@ -17,4 +17,5 @@ Modules
 * [IAM Pwn](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iampwn)
 * [IAM](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iam)
 * [Opsworks](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_opsworks)
+* [Pricing](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_pricing)
 * 
