@@ -43,3 +43,5 @@ To undo and start tracking again:
 ```
 git update-index --no-assume-unchanged $whatever.py
 ```
+
+# Got this far? Head over to usage
