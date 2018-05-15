@@ -8,5 +8,6 @@ Modules
 * [Data Pipeline](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_datapipeline)
 * [Database (local)](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_database_operations)
 * [DynamoDB](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_dynamodb)
+* [DynamoDBStreams](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_dynamodbstreams)
 * EC2
 * EMR
