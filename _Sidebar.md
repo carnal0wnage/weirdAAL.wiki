@@ -16,11 +16,13 @@ Modules
 * [Firehose](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_firehose)
 * [IAM Pwn](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iampwn)
 * [IAM](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_iam)
+* Lightsail
 * [Opsworks](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_opsworks)
 * [Pricing](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_pricing)
 * [RDS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_rds)
 * [Recon](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_recon)
 * [Route53](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_route53)
+* S3
 * [SES](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ses)
 * [SQS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_sqs)
 * [STS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_sts)
