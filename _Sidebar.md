@@ -22,7 +22,7 @@ Modules
 * [RDS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_rds)
 * [Recon](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_recon)
 * [Route53](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_route53)
-* S3
+* [S3](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_s3)
 * [SES](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_ses)
 * [SQS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_sqs)
 * [STS](https://github.com/carnal0wnage/weirdAAL/wiki/_modules_sts)
