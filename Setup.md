@@ -20,8 +20,11 @@ pip3 install -r requirements.txt
 
 ### OSX Setup
 
+Python 2.7 is still the default on OSX, so you need to install Python 3 to get weirdAAL working:
 ```
-brew install python
+$ brew install python
+$ python3 -m venv weirdAAL
+$ pip3 install -r requirements.txt
 ```
 
 
