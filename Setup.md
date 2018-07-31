@@ -18,6 +18,11 @@ pip3 install -r requirements.txt
 
 ```
 
+### OSX Setup
+
+```
+brew install python
+```
 
 
 # Set up the database
