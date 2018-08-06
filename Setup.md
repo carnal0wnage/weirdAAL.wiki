@@ -40,7 +40,7 @@ created table: services
 ```
 
 # Ignoring local file changes
-Important / sensitive files should be included in .gitignore but in the event one isnt you can do the below to tell git to ignore changes in it
+Important / sensitive files should be included in .gitignore but in the event one isn't you can do the below to tell git to ignore changes in it
 
 You may want to run the following command to ignore changes to your $whatever.py file when you git pull in the future:
 ```
